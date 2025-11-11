@@ -1,0 +1,15 @@
+com/example/TcknValidatorTest$InvalidLengthTests.class
+com/example/TcknValidatorTest$NonNumericTests.class
+com/example/TcknValidatorTest$ValidTcknTests.class
+com/example/TcknValidatorTest$LeadingZeroTests.class
+com/example/TcknValidatorTest$BoundaryTests.class
+com/example/TcknValidatorTest.class
+com/example/TcknValidatorTest$NullEmptyTests.class
+com/example/TcknChecksumUtilTest$ChecksumValidationTests.class
+com/example/TcknValidatorTest$ValidationOrderTests.class
+com/example/TcknValidatorTest$InvalidChecksumTests.class
+com/example/TcknChecksumUtilTest$ErrorHandlingTests.class
+com/example/TcknChecksumUtilTest$ChecksumCalculationTests.class
+com/example/TcknChecksumUtilTest.class
+com/example/TcknValidatorTest$EnumHelperTests.class
+com/example/TcknChecksumUtilTest$EdgeCaseTests.class

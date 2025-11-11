@@ -1,4 +1,4 @@
-package util;
+package com.example.util;
 
 /**
  * Utility class for TCKN (Turkish Identification Number) checksum calculations.

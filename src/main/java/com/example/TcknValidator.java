@@ -1,4 +1,6 @@
-import util.TcknChecksumUtil;
+package com.example;
+
+import com.example.util.TcknChecksumUtil;
 
 /**
  * Validates Turkish Identification Numbers (TCKN) with comprehensive validation.
